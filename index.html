@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kepalin — Nasi Kepal </title>
+  <meta name="description" content="Nasi Kepal Siap Saji - kepalin. Pre-order H-1, pilihan varian sehat, delivery cepat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#D97706; /* primary warm color */
+      --muted:#6B7280;
+      --bg:#fff;
+      --card:#FAFAFA;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#111}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#FDE68A,#FB923C);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+    nav{display:flex;gap:16px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:flex;gap:32px;align-items:center;padding:32px 0}
+    .hero-left{flex:1}
+    .hero-right{flex:1;display:flex;justify-content:center}
+    .hero h1{font-size:32px;margin:0 0 12px}
+    .hero p{margin:0 0 18px;color:var(--muted)}
+    .variants{display:flex;gap:8px;flex-wrap:wrap}
+    .variant{background:var(--card);padding:8px 12px;border-radius:10px;font-weight:600}
+    .hero-img{width:320px;height:320px;border-radius:18px;background:#F3F4F6;display:flex;align-items:center;justify-content:center}
+    .hero-img img{max-width:100%;max-height:100%;border-radius:12px}
+
+    /* Menu grid */
+    .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:24px}
+    .card{background:#fff;border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(17,24,39,0.06)}
+    .card img{width:100%;height:140px;object-fit:cover;border-radius:8px}
+    .card h3{margin:10px 0 6px}
+    .price{font-weight:700;color:var(--accent)}
+    .small{font-size:13px;color:var(--muted)}
+
+    /* Order bar */
+    .order-bar{position:sticky;bottom:18px;left:0;right:0;padding:12px;display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto}
+    .order-card{background:#111;color:#fff;padding:12px 16px;border-radius:12px;display:flex;align-items:center;justify-content:space-between;width:100%}
+    .order-card .txt{font-weight:700}
+    .order-card .btn{background:var(--accent);padding:10px 14px;border-radius:10px;color:#fff;text-decoration:none;font-weight:700}
+
+    /* Footer */
+    footer{border-top:1px solid #E5E7EB;padding:18px 0;margin-top:28px;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media(max-width:720px){
+      .hero{flex-direction:column}
+      .hero-img{width:220px;height:220px}
+      .logo{width:44px;height:44px}
+      .order-bar{padding:10px}
+    }
+
+    /* small helper */
+    .muted{color:var(--muted)}
+    .badge{display:inline-block;padding:6px 8px;border-radius:999px;background:#FEEBC8;color:#92400E;font-weight:700;font-size:13px}
+  </style>
+</head>
+<body>
+  <header class="container">
+    <div class="brand">
+      <div class="logo">K</div>
+      <div>
+        <div style="font-weight:700">Kepalin</div>
+        <div class="muted" style="font-size:13px"> Pre-order H-1</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#about">Tentang</a>
+      <a href="#contact">Kontak</a>
+      <a class="cta" id="pesan-now">Pesan Hari Ini</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <div class="badge">Pilihan Sehat</div>
+        <h1>Nasi Kepal Sehat — Praktis & Bergizi</h1>
+        <p>Kami menyajikan nasi kepal dengan bahan berkualitas, porsi seimbang, dan varian lokal yang cocok untuk semua kalangan. Sistem pre-order H-1 untuk menjamin kualitas rasa.</p>
+
+        <div class="variants" aria-hidden>
+          <div class="variant">Original Ayam</div>
+          <div class="variant">ayam pedas daun jeruk</div>
+          <div class="variant">Tuna Pedas</div>
+          <div class="variant">Vegetarian</div>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:12px">
+          <a class="cta" id="pesan-hero">Pesan Hari Ini</a>
+          <a href="#menu" style="padding:10px 14px;border-radius:10px;background:#F3F4F6;text-decoration:none;color:#111;font-weight:700">Lihat Menu</a>
+        </div>
+
+        <p class="muted" style="margin-top:12px">Pre-order paling lambat H-1. Pengiriman dalam kota maksimal 1 jam dari dapur.</p>
+      </div>
+      <div class="hero-right">
+        <div class="hero-img">
+         
+          <img src="bahlii.jpg" alt="KEPALIN">
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <h2>Menu Populer</h2>
+      <div class="menu-grid" style="margin-top:12px">
+       
+        <article class="card">
+          <img src="bahlil.jpg" alt="Nasi Kepal Ayam original">
+          <h3>Nasi Kepal Original Ayam</h3>
+          <p class="small">Rasa ayam original tidak pedas.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+            <div class="price">Rp 7.000</div>
+            <a class="btn-order" data-title="Nasi Kepal Original Ayam" href="#">Pesan</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="bahlill.jpg" alt="Nasi Kepal ayam pedas daun jeruk">
+          <h3>Nasi Kepal ayam pedas daun jeruk</h3>
+          <p class="small">Rasa ayam pedas yang ditaburi daun jeruk.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+            <div class="price">Rp 7.000</div>
+            <a class="btn-order" data-title="Kepalin ayam pedas daun jeruk" href="#">Pesan</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=800&q=60" alt="Nasi Kepal Tuna">
+          <h3>Nasi Kepal Tuna Pedas</h3>
+          <p class="small">Ikan tuna segar dengan cabai pilihan.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+            <div class="price">Rp 7.000</div>
+            <a class="btn-order" data-title="Nasi Kepal Tuna Pedas" href="#">Pesan</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=60" alt="Nasi Kepal Vegetarian">
+          <h3>Nasi Kepal Vegetarian</h3>
+          <p class="small">Pilihan sehat tanpa daging, penuh sayur dan protein nabati.</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+            <div class="price">Rp 7.000</div>
+            <a class="btn-order" data-title="Nasi Kepal Vegetarian" href="#">Pesan</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:26px">
+      <h2>Tentang Kepalin</h2>
+      <p class="muted">Kepalin adalah layanan makanan siap saji yang fokus pada kualitas bahan, porsi bergizi, dan kenyamanan pre-order digital. Sistem pre-order H-1 membantu kami menjamin kesegaran dan meminimalkan limbah makanan.</p>
+
+      <div style="display:flex;gap:16px;margin-top:12px;flex-wrap:wrap">
+        <div class="card" style="flex:1;min-width:220px">
+          <h3>SOP Kualitas</h3>
+          <p class="small">Resep baku, pengecekan rasa berkala, dan QC sebelum pengiriman.</p>
+        </div>
+        <div class="card" style="flex:1;min-width:220px">
+          <h3>Pengemasan</h3>
+          <p class="small">Kemasan food-grade, label tanggal, dan instruksi penyajian.</p>
+        </div>
+        <div class="card" style="flex:1;min-width:220px">
+          <h3>Pengiriman</h3>
+          <p class="small">Kerjasama dengan kurir internal, jangkauan 1 jam dari dapur.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:26px">
+      <h2>Kontak & Pemesanan</h2>
+      <p class="muted">Untuk pesan cepat, klik tombol <strong>Pesan Hari Ini</strong> atau isi form pre-order di link berikut:</p>
+      <p><a href="#" id="google-form" style="text-decoration:none;color:var(--accent);font-weight:700"></a></p>
+
+      <div style="display:flex;gap:12px;margin-top:8px;align-items:center;flex-wrap:wrap">
+        <div class="card" style="min-width:220px">
+          <h3>Instagram</h3>
+          <p class="small">@kepalinajadulu — update menu harian & promo</p>
+        </div>
+        <div class="card" style="min-width:220px">
+          <h3> WhatsApp</h3>
+          <p class="small">0821-2905-6599 (ale)</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- sticky order bar -->
+  <div class="order-bar">
+    <div class="order-card">
+      <div>
+        <div class="txt">Siap pesan? Pre-order H-1</div>
+        <div class="muted" style="font-size:13px">Kirim lewat Google Form atau WhatsApp kami</div>
+      </div>
+      <a class="btn" id="pesan-bottom">Pesan Hari Ini</a>
+    </div>
+  </div>
+
+  <footer class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <strong>Kepalin</strong>
+        <div class="muted">kepalin aja dulu • Pre-order H-1</div>
+      </div>
+      <div class="muted">© 2025 Kepalin — gaboleh nyontek</div>
+    </div>
+  </footer>
+
+  <script>
+    
+    const GOOGLE_FORM_LINK = 'https://docs.google.com/forms/d/e/1FAIpQLScUrP_PPudO-D6KzB3K0XKKi6cStx73ncuj8A_Mn19Gm5r18Q/viewform?usp=publish-editor';
+    document.getElementById('google-form').href = GOOGLE_FORM_LINK;
+    function openOrder(){ window.open(GOOGLE_FORM_LINK, '_blank'); }
+    document.getElementById('pesan-now').addEventListener('click', openOrder);
+    document.getElementById('pesan-hero').addEventListener('click', openOrder);
+    document.getElementById('pesan-bottom').addEventListener('click', openOrder);
+
+    // tombol pada tiap card
+    document.querySelectorAll('.btn-order').forEach(btn=>{
+      btn.addEventListener('click', (e)=>{
+        e.preventDefault();
+        const title = btn.dataset.title || 'Pesanan Kepalin';
+        
+        openOrder();
+      })
+    })
+
+    
+  </script>
+</body>
+</html>
